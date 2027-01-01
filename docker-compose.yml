@@ -6,7 +6,8 @@ services:
     container_name: tg-bot
     restart: unless-stopped
     env_file:
-      - .env
+      - path: .env
+        required: false
     # Uncomment if USE_WEBHOOK=true
     # ports:
     #   - "${WEBHOOK_PORT:-8080}:${WEBHOOK_PORT:-8080}"
